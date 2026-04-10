@@ -1,0 +1,71 @@
+h1{
+    text-align: center;
+    
+}
+h1:hover{
+    translate: 20%;
+    transition: 3s;
+}
+section{
+    border: solid;
+    width: 70vw;
+    float: right;
+    margin: 0px;
+    height: 70vh;
+}
+nav{
+    border: solid;
+    width: 27vw;
+    margin: 0px;
+    float: left;
+    height: 70vh;
+}
+header{
+    border: solid;
+    height:15vh;
+    margin: 0px;
+}
+footer{
+    border: solid;
+    height:15vh;
+    clear: both;
+    margin: 0px;
+}
+h3{
+    text-align: center;
+}
+iframe{
+    width: 69vw;
+    height: 69vh;
+}
+label{
+    display: inline-block;
+    width: 15vw;
+    margin-bottom: 5px;
+}
+input{
+    display: inline-block;
+    width: 20vw;
+    padding: 5px;
+    margin-bottom: 5px;
+}
+.labrad{
+    width: 3vw;
+}
+#oui{
+    width: 10px;
+}
+#non{
+    width: 10px;
+} 
+fieldset{
+    border: solid;
+    margin: auto;
+}
+#lomima{
+    margin: auto;
+    width: 45vw;
+}
+.tara{
+    width: 8vw;
+}

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>enregistrement</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" type="text/css" media="screen" href="mesStyle.css" />
+    <script src="controles.js"></script>
+  </head>
+  <body>
+    <form action="" onsubmit="return verif()">
+      <fieldset id="lomima">
+        <legend>Enregistrement d'un colis</legend>
+        <fieldset>
+          <legend>Expiditeur</legend>
+          <label for="cin">Cin</label>
+          <input type="text" id="cin" />
+          <span id="ercin"></span>
+        </fieldset>
+        <fieldset>
+          <legend>Destinataire</legend>
+          <div>
+            <label for="name">Nom & Prenom</label>
+            <input type="text" id="name" />
+            <span id="ernom"></span>
+          </div>
+          <div>
+            <label for="adr">Adress</label>
+            <input type="text" id="adr" />
+            <span id="eradr"></span>
+          </div>
+          <div>
+            <label for="cp">Code postal</label>
+            <input type="text" id="cp" />
+            <span id="ercp"></span>
+          </div>
+
+          <fieldset>
+            <legend>Colis</legend>
+            <div>
+              <label for="">Fragile</label>
+              <input type="radio" name="1" id="oui" />
+              <label for="oui" class="labrad">Oui</label>
+              <input type="radio" name="1" id="non" />
+              <label for="non" class="labrad">Non</label>
+              <br />
+              <span id="errad"></span>
+            </div>
+            <div>
+              <label for="select">Transporteur</label>
+              <select name="" id="select">
+                <option value="">sélectioner un Transporteur</option>
+                <option value="AE512">FastColis</option>
+                <option value="BC542">Express Service</option>
+                <option value="B2355">RapidLiv</option>
+              </select>
+              <span id="erselect"></span>
+            </div>
+          </fieldset>
+          <div>
+            <input type="reset" value="Annuler" class="tara" />
+            <input type="submit" value="Ajouter" class="tara" />
+          </div>
+        </fieldset>
+      </fieldset>
+    </form>
+  </body>
+</html>
